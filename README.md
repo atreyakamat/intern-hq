@@ -52,7 +52,7 @@ Open `http://localhost:3000`.
 
 ### Backend
 
-See [backend/.env.example](/g:/Projects/intern-hq/backend/.env.example) for the full list.
+See [backend/.env.example](backend/.env.example) for the full list.
 
 Important variables:
 
@@ -75,9 +75,9 @@ If omitted in production, the frontend defaults to same-origin requests.
 
 ## Docs
 
-- Deployment: [docs/DEPLOYMENT.md](/g:/Projects/intern-hq/docs/DEPLOYMENT.md)
-- Usage: [docs/USAGE.md](/g:/Projects/intern-hq/docs/USAGE.md)
-- Technical architecture: [docs/ARCHITECTURE.md](/g:/Projects/intern-hq/docs/ARCHITECTURE.md)
+- Deployment: [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md)
+- Usage: [docs/USAGE.md](docs/USAGE.md)
+- Technical architecture: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 
 ## Notes
 
